@@ -1,0 +1,2 @@
+# SpringBoot-Project-Generator
+一个SpringBoot项目快速生成工具。这个工具将支持配置化生成多模块SpringBoot项目, 提供了完整的SpringBoot项目生成解决方案，支持自定义配置，开箱即用
